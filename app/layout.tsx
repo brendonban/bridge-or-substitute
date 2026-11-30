@@ -6,7 +6,7 @@ import { D3_SRC } from "./d3src";
 export const metadata: Metadata = {
   title: "Bridge or Substitute",
   description:
-    "A three-study research program at Universiti Malaya on AI companions, self-compassion and help-seeking among Malaysian men.",
+    "A four-study research program at Universiti Malaya on AI companions, self-compassion and help-seeking among Malaysian men.",
 };
 
 export const viewport: Viewport = { width: "device-width", initialScale: 1, viewportFit: "cover" };
