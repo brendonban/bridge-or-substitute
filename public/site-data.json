@@ -329,6 +329,36 @@
       "open": false,
       "photo": "/uploads/1795166441651-brendon.webp",
       "cite": "Ban, B. R. J."
+    },
+    {
+      "name": "Lim Jia Yu",
+      "badge": "AI Tech",
+      "icon": "person",
+      "sub": "PhD Student, National University of Singapore",
+      "bio": "",
+      "works": "",
+      "email": "jiayu.lim@u.nus.edu",
+      "links": [
+        {
+          "type": "website",
+          "url": "https://www.jiayulim.com/"
+        },
+        {
+          "type": "linkedin",
+          "url": "https://www.linkedin.com/in/jiayu-lim"
+        },
+        {
+          "type": "github",
+          "url": "https://github.com/Pyrexiaa"
+        },
+        {
+          "type": "scholar",
+          "url": "https://scholar.google.com/citations?user=IdRGEucAAAAJ&hl=en"
+        }
+      ],
+      "open": false,
+      "photo": "",
+      "cite": "Lim, J. Y."
     }
   ],
   "timelines": {
