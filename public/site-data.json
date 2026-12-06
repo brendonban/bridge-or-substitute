@@ -425,7 +425,6 @@
   "nav": {
     "hidden": [
       "studies",
-      "blog",
       "get-involved",
       "why"
     ]
